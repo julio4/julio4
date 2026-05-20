@@ -2,7 +2,5 @@
 
 ```cli
 julio4@github:~ $ whoami
-
-  • 🌱 Focus on verifiable, secure and reliable softwares
-  • ⚡ Software engineer
+  • 🌱 Focus on high-performance, secure and reliable softwares
 ```
