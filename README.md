@@ -1,6 +1,6 @@
 # Hi there! 👋
 
 ```cli
-julio4@github:~ $ whoami
-  • 🌱 Focus on high-performance, secure and reliable softwares
+jules@github:~ $ whoami
+  • ⚡ Engineer with focus on high-performance, secure and reliable softwares 
 ```
